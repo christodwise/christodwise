@@ -49,20 +49,6 @@ I thrive on designing resilient infrastructures, simplifying deployments, and ma
 | 🔐 **Security & Secrets** | Vault · SOPS |
 | 🧰 **Languages & Scripting** | Bash · Python · Groovy |
 
----
-
-### 📊 My GitHub at a Glance  
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=christodwise&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" />
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=christodwise&theme=radical&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=christodwise&theme=react-dark&bg_color=0D1117&hide_border=true&line=00F5D4&point=FFFFFF" />
-</p>
-
----
 
 ### 🌐 Connect With Me  
 
