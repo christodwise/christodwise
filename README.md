@@ -50,10 +50,20 @@ I thrive on designing resilient infrastructures, simplifying deployments, and ma
 | 🧰 **Languages & Scripting** | Bash · Python · Groovy |
 
 
+### 🚀 Featured Projects  
+
+| Project | What it does |
+|---------|--------------|
+| [**KubePulse**](https://github.com/christodwise/KubePulse) | Read-only Kubernetes monitoring dashboard with alerts, rollout tracking and PostgreSQL insights |
+| [**PG-Shift**](https://github.com/christodwise/PG-Shift) | Web UI for PostgreSQL migrations using `pg_dump` and `pg_restore`, with preflight checks |
+| [**Mongo-Migrate**](https://github.com/christodwise/Mongo-Migrate) | Web UI for MongoDB migrations with live logs and safety confirmations |
+
+---
+
 ### 🌐 Connect With Me  
 
 <p align="center">
-  <a href="https://linkedin.com/in/christo" target="_blank"><img src="https://img.icons8.com/color/48/000000/linkedin.png" width="40" /></a>
+  <a href="https://linkedin.com/in/christojimmy" target="_blank"><img src="https://img.icons8.com/color/48/000000/linkedin.png" width="40" /></a>
   <a href="mailto:christo.j@lifetrenz.com"><img src="https://img.icons8.com/color/48/000000/gmail-new.png" width="40" /></a>
   <a href="https://github.com/christodwise"><img src="https://img.icons8.com/glyph-neue/64/ffffff/github.png" width="40" /></a>
 </p>
@@ -65,3 +75,4 @@ I thrive on designing resilient infrastructures, simplifying deployments, and ma
 🎮 **Favorite Command:**  
 ```bash
 watch -n 5 kubectl get pods -A
+```
